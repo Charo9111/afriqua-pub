@@ -33,11 +33,24 @@ header p {
 }
 nav {
   display: flex;
-  justify-content: space-around;
+  gap: 22px;
+  overflow-x: auto;
+  white-space: nowrap;
   background: white;
-  padding: 13px 4px;
+  padding: 16px 15px;
   border-bottom: 1px solid #ddd;
+  scrollbar-width: none;
 }
+
+nav a {
+  flex-shrink: 0;
+  padding: 8px 5px;
+  color: #126b45;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+}
+  
 nav a {
   color: #126b45;
   text-decoration: none;
@@ -103,17 +116,11 @@ footer {
 
 <nav>
   <a href="#">Pour vous</a>
-  
   <a href="#videos">Vidéos</a>
-  
   <a href="#football">Football</a>
-  
   <a href="#politique">Politique</a>
-  
   <a href="#technologie">Technologie</a>
-  
   <a href="#messages">Messages</a>
-  
   <a href="#pages">Pages</a>
 </nav>
 
