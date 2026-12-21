@@ -1,2 +1,2 @@
-# afriqua-pub
+# News UNIVERSAL 
 Réseau social AFRIQUA PUB
